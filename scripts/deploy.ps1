@@ -1,4 +1,4 @@
-# Публикация приложения на GitHub Pages (ветка gh-pages).
+﻿# Публикация приложения на GitHub Pages (ветка gh-pages).
 # Запуск: powershell -ExecutionPolicy Bypass -File scripts\deploy.ps1
 $ErrorActionPreference = 'Stop'
 
