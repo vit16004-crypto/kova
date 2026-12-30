@@ -1,6 +1,6 @@
 import { navigate } from '../App';
 import { exerciseById } from '../data/exercises';
-import ExerciseAnimation from '../components/ExerciseAnimation';
+import ExerciseDemo from '../components/ExerciseDemo';
 
 export default function ExerciseDetail({ id }: { id: string }) {
   const ex = exerciseById(id);
@@ -36,7 +36,7 @@ export default function ExerciseDetail({ id }: { id: string }) {
         </div>
       )}
 
-      <ExerciseAnimation id={ex.id} />
+      <ExerciseDemo id={ex.id} />
 
       <section className="section">
         <div className="section-title">Как правильно делать</div>

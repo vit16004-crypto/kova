@@ -986,6 +986,15 @@ button.card:hover {
   text-transform: uppercase;
 }
 
+.ex-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #000;
+}
+
 .anim-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
