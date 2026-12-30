@@ -47,7 +47,8 @@ select {
 }
 
 .app-main {
-  padding: 20px 16px calc(var(--nav-height) + 28px);
+  /* + safe-area: контент не прячется под часами/вырезом на iPhone */
+  padding: calc(20px + env(safe-area-inset-top, 0px)) 16px calc(var(--nav-height) + 28px);
 }
 
 .page {
@@ -465,7 +466,9 @@ button.card:hover {
   position: sticky;
   top: 0;
   background: var(--bg);
-  padding-top: 4px;
+  /* заголовок с таймером не уезжает под часы при прокрутке */
+  padding-top: env(safe-area-inset-top, 0px);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
   z-index: 10;
 }
 
