@@ -179,9 +179,6 @@ export default function ActiveWorkout() {
   return (
     <div className="page active-page">
       <header className="active-header">
-        <button className="back-btn" onClick={discard}>
-          ✕ Отменить
-        </button>
         <div className="active-title">
           <h1>{session.name}</h1>
           <span className="active-timer">⏱ {formatDuration(elapsed)}</span>
@@ -279,6 +276,10 @@ export default function ActiveWorkout() {
 
       <button className="btn primary big" onClick={finish}>
         ✅ Завершить и сохранить
+      </button>
+
+      <button className="btn danger" onClick={discard}>
+        ✕ Отменить тренировку
       </button>
 
       {restUntil !== null && (

@@ -17,11 +17,7 @@ export default function ExerciseDetail({ id }: { id: string }) {
   }
 
   return (
-    <div className="page">
-      <button className="back-btn" onClick={() => navigate('/exercises')}>
-        ← Назад
-      </button>
-
+    <div className="page detail-page">
       <header className="detail-header">
         <span className="detail-emoji">{ex.emoji}</span>
         <h1>{ex.name}</h1>
@@ -69,6 +65,12 @@ export default function ExerciseDetail({ id }: { id: string }) {
           <div className="tip-box">{ex.tip}</div>
         </section>
       )}
+
+      <div className="bottom-bar">
+        <button className="btn secondary big" onClick={() => navigate('/exercises')}>
+          ← Назад к упражнениям
+        </button>
+      </div>
     </div>
   );
 }

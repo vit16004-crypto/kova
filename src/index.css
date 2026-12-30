@@ -248,17 +248,25 @@ button.card:hover {
   color: var(--accent);
 }
 
-.back-btn {
-  align-self: flex-start;
-  background: none;
-  border: none;
-  color: var(--text-dim);
-  font-size: 15px;
-  padding: 4px 0;
+/* Крупная кнопка действий внизу экрана — удобно нажимать большим пальцем */
+.bottom-bar {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(var(--nav-height) + env(safe-area-inset-bottom, 0px) + 10px);
+  width: calc(100% - 32px);
+  max-width: 528px;
+  z-index: 55;
 }
 
-.back-btn:hover {
-  color: var(--accent);
+.bottom-bar .btn {
+  min-height: 54px;
+  font-size: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.detail-page {
+  padding-bottom: 84px;
 }
 
 .icon-btn {
