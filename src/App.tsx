@@ -6,6 +6,7 @@ import WorkoutsPage from './pages/WorkoutsPage';
 import ActiveWorkout from './pages/ActiveWorkout';
 import DiaryPage from './pages/DiaryPage';
 import StatsPage from './pages/StatsPage';
+import AnimGallery from './pages/AnimGallery';
 
 function currentRoute(): string {
   return window.location.hash.replace(/^#/, '') || '/';
@@ -47,6 +48,7 @@ export default function App() {
   else if (route.startsWith('/exercises')) page = <ExercisesPage />;
   else if (route.startsWith('/diary')) page = <DiaryPage />;
   else if (route.startsWith('/stats')) page = <StatsPage />;
+  else if (route.startsWith('/__anim')) page = <AnimGallery />;
   else page = <WorkoutsPage />;
 
   const hideNav = route === '/active';
